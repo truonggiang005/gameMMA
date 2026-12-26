@@ -1,0 +1,81 @@
+[
+ {
+  "id": "lion",
+  "name": "LION Championship",
+  "country": "Việt Nam",
+  "code": "LC",
+  "note": "Mô phỏng trong game. FIGHTER LIFE không phải đối tác và không được LION Championship bảo trợ.",
+  "fighters": "res://data/tournament/lion_fighters.json",
+  "venues": [
+   "Nhà thi đấu Hà Nội (mô phỏng)",
+   "Nhà thi đấu TP. Hồ Chí Minh (mô phỏng)",
+   "Nhà thi đấu Bắc Ninh (mô phỏng)",
+   "Nhà thi đấu Đà Nẵng (mô phỏng)"
+  ],
+  "divisions": [
+   {
+    "id": "f48",
+    "name": "48kg nữ",
+    "gender": "nu",
+    "min_kg": 45,
+    "max_kg": 48
+   },
+   {
+    "id": "f52",
+    "name": "52kg nữ",
+    "gender": "nu",
+    "min_kg": 48,
+    "max_kg": 52
+   },
+   {
+    "id": "f56",
+    "name": "56kg nữ",
+    "gender": "nu",
+    "min_kg": 52,
+    "max_kg": 56
+   },
+   {
+    "id": "m52",
+    "name": "52kg nam",
+    "gender": "nam",
+    "min_kg": 45,
+    "max_kg": 52
+   },
+   {
+    "id": "m56",
+    "name": "56kg nam",
+    "gender": "nam",
+    "min_kg": 52,
+    "max_kg": 56
+   },
+   {
+    "id": "m60",
+    "name": "60kg nam",
+    "gender": "nam",
+    "min_kg": 56,
+    "max_kg": 60
+   },
+   {
+    "id": "m65",
+    "name": "65kg nam",
+    "gender": "nam",
+    "min_kg": 60,
+    "max_kg": 65
+   },
+   {
+    "id": "m70",
+    "name": "70kg nam",
+    "gender": "nam",
+    "min_kg": 65,
+    "max_kg": 70
+   },
+   {
+    "id": "m77",
+    "name": "77kg nam",
+    "gender": "nam",
+    "min_kg": 70,
+    "max_kg": 77
+   }
+  ]
+ }
+]

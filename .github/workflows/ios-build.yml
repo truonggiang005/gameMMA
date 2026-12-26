@@ -1,0 +1,75 @@
+name: Build iOS Unsigned IPA
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  build-ios:
+    runs-on: macos-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download Godot 4.3 & iOS export template
+        run: |
+          set -euo pipefail
+          curl -fsSL -o godot.zip "https://github.com/godotengine/godot/releases/download/4.3-stable/Godot_v4.3-stable_macos.universal.zip"
+          unzip -q godot.zip
+          mv Godot.app /Applications/Godot.app
+          rm godot.zip
+
+          TEMPLATES_DIR="$HOME/Library/Application Support/Godot/export_templates/4.3.stable"
+          mkdir -p "$TEMPLATES_DIR"
+          curl -fsSL -o templates.tpz "https://github.com/godotengine/godot/releases/download/4.3-stable/Godot_v4.3-stable_export_templates.tpz"
+          unzip -j -q templates.tpz "templates/ios.zip" "templates/version.txt" -d "$TEMPLATES_DIR"
+          rm templates.tpz
+          ls -lh "$TEMPLATES_DIR"
+
+      - name: Import project & export Xcode project
+        run: |
+          set -euo pipefail
+          GODOT="/Applications/Godot.app/Contents/MacOS/Godot"
+          mkdir -p build/ios
+          "$GODOT" --headless --path . --import --quit
+          "$GODOT" --headless --path . --export-release "iOS" "build/ios/FighterLife.xcodeproj"
+          ls -la build/ios
+
+      - name: Compile unsigned iOS .app and package .ipa
+        run: |
+          set -euo pipefail
+          cd build/ios
+          PROJ=$(ls -d *.xcodeproj | head -n 1)
+          SCHEME="${PROJ%.xcodeproj}"
+          echo "Building project=$PROJ scheme=$SCHEME"
+
+          xcodebuild \
+            -project "$PROJ" \
+            -scheme "$SCHEME" \
+            -configuration Release \
+            -sdk iphoneos \
+            -arch arm64 \
+            -derivedDataPath DerivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            DEVELOPMENT_TEAM="" \
+            build
+
+          APP_PATH=$(find DerivedData/Build/Products/Release-iphoneos -maxdepth 1 -name "*.app" | head -n 1)
+          echo "Found app: $APP_PATH"
+          rm -rf Payload ../FighterLife-unsigned.ipa
+          mkdir -p Payload
+          cp -R "$APP_PATH" Payload/
+          zip -r -q ../FighterLife-unsigned.ipa Payload
+          ls -lh ../FighterLife-unsigned.ipa
+
+      - name: Upload unsigned IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: FighterLife-iOS-IPA
+          path: build/FighterLife-unsigned.ipa
+          retention-days: 30

@@ -1,0 +1,76 @@
+[
+{"id":"pre_coach_plan","npc":"coach","phase":"pre","title":"Bàn kế hoạch thi đấu","start":"a","nodes":{
+ "a":{"text":"Đối thủ là {opponent}, phong cách {style}. {scout} Cậu muốn đánh thế nào?","choices":[
+  {"text":"Tôi muốn tập trung chống vật.","reaction":"Được. Hạ thấp hông, đừng tung đá cao bừa bãi.","effects":[{"plan":"anti_wrestling"},{"mental":{"focus":6}},{"rel":{"trust":2}}],"next":"b"},
+  {"text":"Tôi sẽ giữ trận đấu ở thế đánh đứng.","reaction":"Vậy thì tách ra ngay mỗi khi nó áp sát.","effects":[{"plan":"striking"},{"mental":{"confidence":5}},{"rel":{"trust":1}}],"next":"b"},
+  {"text":"Tôi muốn chiến đấu toàn diện.","reaction":"Toàn diện nghĩa là phải đọc trận cho tốt đấy.","effects":[{"plan":"balanced"},{"mental":{"calm":4}}],"next":"b"},
+  {"text":"Tôi sẽ chủ động vật nó xuống sàn.","conditions":{"min_attr":{"wrestling":55}},"reaction":"Cậu đủ sức làm việc đó. Vào đòn phải có đòn tay mở đường.","effects":[{"plan":"grappling"},{"mental":{"confidence":4}}],"next":"b"}]},
+ "b":{"text":"Còn nhịp độ thì sao?","choices":[
+  {"text":"Ép sân ngay từ đầu.","reaction":"Ép, nhưng đừng xả hết thể lực.","effects":[{"tempo":"high"},{"mental":{"excitement":6}}]},
+  {"text":"Vừa phải, chờ cơ hội.","reaction":"Khôn ngoan.","effects":[{"tempo":"normal"},{"mental":{"calm":4}}]},
+  {"text":"Chậm và chắc.","reaction":"Được, nhưng đừng để giám khảo nghĩ cậu chạy trốn.","effects":[{"tempo":"low"},{"mental":{"calm":5,"excitement":-4}}]}]}}},
+{"id":"pre_coach_opinion","npc":"coach","phase":"pre","title":"Ý kiến về giáo án","start":"a","nodes":{"a":{"text":"Thầy thấy cậu nên giữ kỷ luật, đừng ham knock-out. Đồng ý không?","choices":[
+  {"text":"Em nghe thầy.","reaction":"Tốt. Thầy tin cậu.","effects":[{"rel":{"trust":4,"relationship":2}},{"mental":{"calm":5}}]},
+  {"text":"Em không đồng ý. Em muốn kết thúc sớm.","reaction":"Cậu lớn rồi, tự chịu lấy. Nhưng thầy không vui đâu.","effects":[{"rel":{"trust":-5,"relationship":-3}},{"mental":{"excitement":6,"confidence":3}},{"fight_flag":"disagreed_coach"},{"story":"Bất đồng với huấn luyện viên trước trận gặp {opponent}."}]}]}}},
+{"id":"pre_coach_deep","npc":"coach","phase":"pre","title":"Lời khuyên chuyên sâu","conditions":{"flag":"coach_deep"},"start":"a","nodes":{"a":{"text":"Giờ thầy mới nói chuyện này: {weakness}","choices":[
+  {"text":"Em sẽ tập trung phản đòn.","reaction":"Chờ nó thu tay rồi trả đòn.","effects":[{"plan":"counter"},{"mental":{"focus":7}}]},
+  {"text":"Em sẽ giữ khoảng cách.","reaction":"Đá thấp và di chuyển. Đừng đứng yên.","effects":[{"plan":"distance"},{"mental":{"calm":6}}]}]}}},
+{"id":"pre_opp","npc":"role:opponent","phase":"pre","title":"Đối đáp trước trận","current_opponent":true,"start":"a","nodes":{"a":{"text":{"default":"Sắp gặp nhau rồi. Có gì muốn nói không?","hung_hang":"Nghe nói cậu định thắng tôi? Nói lại nghe xem.","rival":"Lại là cậu. Lần này tôi không nương tay."},"choices":[
+  {"text":"Chúc cả hai thi đấu đẹp.","reaction":{"default":"Cảm ơn. Chúc bạn may mắn.","hung_hang":"Đẹp? Tôi chỉ cần thắng.","rival":"Giờ mới nói chuyện đẹp à?"},"effects":[{"rel":{"respect":5,"rivalry":-3}},{"mental":{"calm":5}}]},
+  {"text":"Anh sẽ nằm sàn trước khi hết hiệp một.","reaction":{"default":"Tự tin quá mức thì dễ ngã đau.","hung_hang":"Được! Tôi sẽ nhớ câu này.","rival":"Cậu chỉ giỏi nói."},"effects":[{"rel":{"rivalry":8,"respect":-4,"relationship":-4}},{"mental":{"anger":6,"excitement":6,"pressure":4}},{"story":"Khiêu khích {opponent} trước trận."}]},
+  {"text":"Anh nên lo giữ cái cằm của mình.","reaction":{"default":"Lời đe dọa không ghi điểm.","hung_hang":"Thử chạm vào xem.","rival":"Tôi đợi."},"effects":[{"rel":{"rivalry":6,"respect":-2}},{"mental":{"confidence":4,"anger":4}}]},
+  {"text":"Tôi không có gì để nói. Gặp trong lồng.","reaction":{"default":"Được thôi.","hung_hang":"Sợ rồi à?"},"effects":[{"mental":{"focus":6,"calm":3}}]}]}}},
+{"id":"pre_opp_feud","npc":"role:opponent","phase":"pre","title":"Mâu thuẫn cá nhân","current_opponent":true,"conditions":{"flag":"feud:{npc}"},"start":"a","nodes":{"a":{"text":"Chuyện giữa tôi và cậu không còn là thể thao nữa.","choices":[
+  {"text":"Vậy giải quyết cho xong tối nay.","reaction":"Đúng ý tôi.","effects":[{"rel":{"rivalry":5}},{"mental":{"anger":6,"excitement":5}}]},
+  {"text":"Với tôi nó vẫn chỉ là một trận đấu.","reaction":"... Để xem cậu giữ được bình tĩnh bao lâu.","effects":[{"rel":{"respect":4,"rivalry":-4}},{"mental":{"calm":7}}]}]}}},
+{"id":"pre_media","npc":"reporter","phase":"pre","title":"Phỏng vấn trước trận","start":"a","nodes":{
+ "a":{"text":"Anh dự đoán trận gặp {opponent} thế nào?","choices":[
+  {"text":"Tôi sẽ thắng.","reaction":"Rất tự tin. Tôi ghi lại nhé.","effects":[{"mental":{"confidence":5,"pressure":7}},{"event":"evt_promise_win"}],"next":"b"},
+  {"text":"Đây là trận khó, tôi đã chuẩn bị kỹ.","reaction":"Một câu trả lời thận trọng.","effects":[{"mental":{"calm":4,"pressure":-3}},{"rel":{"respect":2}}],"next":"b"},
+  {"text":"Tôi không dự đoán.","reaction":"Độc giả sẽ hơi thất vọng đấy.","effects":[{"mental":{"focus":3}},{"rel":{"relationship":-2}}],"next":"b"}]},
+ "b":{"text":"Anh đánh giá {opponent} ra sao?","choices":[
+  {"text":"Một võ sĩ giỏi, tôi tôn trọng.","reaction":"Cảm ơn anh.","effects":[{"rel":{"relationship":2,"trust":2}},{"mental":{"calm":3}}]},
+  {"text":"Bị thổi phồng quá mức.","reaction":"Câu này sẽ lên tiêu đề.","effects":[{"mental":{"pressure":6,"excitement":4}},{"fight_flag":"insulted_in_media"},{"story":"Chê {opponent} trên truyền thông."}]}]}}},
+{"id":"post_coach_win","npc":"coach","phase":"post","title":"Nói chuyện sau chiến thắng","conditions":{"result":"win"},"start":"a","nodes":{"a":{"text":"Thắng rồi ({method}). {review}","choices":[
+  {"text":"Cảm ơn thầy. Em nên cải thiện gì?","reaction":"{improve}","effects":[{"rel":{"trust":4,"respect":3}}]},
+  {"text":"Em đánh quá hay mà.","reaction":"Kiêu là thua sớm đấy.","effects":[{"rel":{"respect":-3}}]},
+  {"text":"Trận tới em muốn đối thủ mạnh hơn.","reaction":"Muốn thì tập gấp đôi.","effects":[{"rel":{"relationship":2}},{"story":"Đặt mục tiêu gặp đối thủ mạnh hơn."}]}]}}},
+{"id":"post_coach_loss","npc":"coach","phase":"post","title":"Nói chuyện sau thất bại","conditions":{"result":"loss"},"start":"a","nodes":{"a":{"text":"Ngẩng đầu lên. Thua ({method}) chưa phải là hết. {review}","choices":[
+  {"text":"Lỗi của em. Mình xem lại băng nhé.","reaction":"{improve}","effects":[{"rel":{"trust":5,"respect":4}}]},
+  {"text":"Kế hoạch của thầy có vấn đề.","reaction":"Vậy sao? Ngồi xuống, nói cho rõ.","effects":[{"rel":{"trust":-6,"relationship":-4}},{"story":"Đổ lỗi cho huấn luyện viên sau trận thua."}]},
+  {"text":"Em cần thời gian.","reaction":"Nghỉ đi. Thầy chờ.","effects":[{"rel":{"relationship":2}}]}]}}},
+{"id":"post_coach_draw","npc":"coach","phase":"post","title":"Nói chuyện sau trận hòa","conditions":{"result":"draw"},"start":"a","nodes":{"a":{"text":"Hòa. Không thắng được vì còn chỗ hở. {review}","choices":[
+  {"text":"Thầy chỉ cho em.","reaction":"{improve}","effects":[{"rel":{"trust":3}}]},
+  {"text":"Em nghĩ em thắng.","reaction":"Giám khảo không nghĩ vậy.","effects":[{"rel":{"respect":-2}}]}]}}},
+{"id":"post_coach_promise","npc":"coach","phase":"post","title":"Chuyện bất đồng trước trận","conditions":{"fight_flag":"disagreed_coach"},"start":"a","nodes":{"a":{"text":"Trước trận cậu không chịu nghe thầy. Giờ nghĩ sao?","choices":[
+  {"text":"Em xin lỗi thầy.","reaction":"Biết vậy là được.","effects":[{"rel":{"trust":5,"relationship":4}},{"story":"Hòa giải với huấn luyện viên."}]},
+  {"text":"Em vẫn giữ quan điểm.","reaction":"Cứng đầu.","effects":[{"rel":{"trust":-3}}]}]}}},
+{"id":"post_opp","npc":"role:opponent","phase":"post","title":"Gặp đối thủ sau trận","current_opponent":true,"start":"a","nodes":{"a":{"text":{"default":"Trận đấu kết thúc rồi.","hung_hang":"Sao? Còn gì muốn nói?","rival":"Đừng tưởng thế là xong."},"choices":[
+  {"text":"Bắt tay nhé. Anh đấu rất hay.","reaction":{"default":"Cảm ơn. Bạn cũng vậy.","hung_hang":"Hừ... cũng được.","rival":"... Được. Tạm gác lại."},"effects":[{"rel":{"respect":7,"rivalry":-8,"relationship":5}},{"event":"evt_reconcile"}]},
+  {"text":"Tôi đã nói rồi mà.","conditions":{"result":"win"},"reaction":{"default":"Cứ tận hưởng đi.","hung_hang":"Tái đấu! Tôi sẽ đòi lại."},"effects":[{"rel":{"rivalry":8,"respect":-5}},{"story":"Khiêu khích {opponent} sau trận."}]},
+  {"text":"Anh mạnh hơn tôi hôm nay.","conditions":{"result":"loss"},"reaction":{"default":"Bạn dám thừa nhận, tôi nể.","hung_hang":"Biết vậy là tốt."},"effects":[{"rel":{"respect":6,"rivalry":-4}}]},
+  {"text":"Tôi muốn gặp lại anh.","reaction":{"default":"Lúc nào cũng sẵn.","hung_hang":"Tôi đợi."},"effects":[{"rel":{"rivalry":5}},{"event":"evt_challenge"}]}]}}},
+{"id":"post_media","npc":"reporter","phase":"post","title":"Phỏng vấn sau trận","start":"a","nodes":{
+ "a":{"text":"Cảm xúc của anh lúc này?","choices":[
+  {"text":"Biết ơn người đã ủng hộ tôi.","reaction":"Rất chân thành.","effects":[{"rel":{"relationship":3,"trust":2}}],"next":"b"},
+  {"text":"Tôi nhận trách nhiệm cho mọi sai sót.","reaction":"Không nhiều người nói được vậy.","effects":[{"rel":{"respect":5}}],"next":"b"},
+  {"text":"Hoàn cảnh không ủng hộ tôi.","reaction":"Khán giả có thể không đồng tình.","effects":[{"rel":{"respect":-5}},{"story":"Đổ lỗi cho hoàn cảnh trên truyền thông."}],"next":"b"}]},
+ "b":{"text":"Mục tiêu tiếp theo của anh?","choices":[
+  {"text":"Tập tiếp và tiến bộ từng ngày.","reaction":"Chúc anh thành công.","effects":[{"rel":{"relationship":2}}]},
+  {"text":"Tôi muốn thách đấu lại {opponent}.","reaction":"Tôi sẽ đưa tin.","effects":[{"event":"evt_challenge"}]}]}}},
+{"id":"normal_coach","npc":"coach","phase":"normal","title":"Hỏi thăm việc tập","start":"a","nodes":{"a":{"text":"Dạo này tập thế nào?","choices":[
+  {"text":"Em muốn thầy chỉ thêm.","reaction":"Có tinh thần đấy. Mai đến sớm.","effects":[{"rel":{"trust":2,"relationship":2}}]},
+  {"text":"Em mệt, muốn nghỉ.","reaction":"Nghỉ cũng là tập. Nhưng đừng lười.","effects":[]}]}}},
+{"id":"normal_manager","npc":"manager","phase":"normal","title":"Trao đổi với quản lý","start":"a","nodes":{"a":{"text":"Em ổn không? Chị cần biết nếu có vấn đề sức khỏe.","choices":[
+  {"text":"Em sẽ báo chị ngay nếu có.","reaction":"Tốt, chị yên tâm.","effects":[{"rel":{"trust":3}}]},
+  {"text":"Chị đừng lo nhiều quá.","reaction":"Lo là việc của chị mà.","effects":[{"rel":{"trust":-1}}]}]}}},
+{"id":"normal_team","npc":"teammate","phase":"normal","title":"Rủ tập đối kháng","start":"a","nodes":{"a":{"text":"Ê, làm vài hiệp đối kháng không?","choices":[
+  {"text":"Chơi luôn!","reaction":"Được, tao không nhường đâu.","effects":[{"rel":{"relationship":3}}]},
+  {"text":"Để hôm khác.","reaction":"Ờ, né thì nói né.","effects":[{"rel":{"relationship":-1}}]}]}}},
+{"id":"normal_promoter","npc":"promoter","phase":"normal","title":"Chào hỏi ban tổ chức","start":"a","nodes":{"a":{"text":"Chúng tôi mong các võ sĩ thi đấu chuyên nghiệp.","choices":[
+  {"text":"Tôi sẽ tuân thủ luật.","reaction":"Rất tốt.","effects":[{"rel":{"trust":2}}]},
+  {"text":"Cứ cho tôi đối thủ xứng tầm.","reaction":"Chúng tôi ghi nhận, nhưng không hứa trước.","effects":[{"rel":{"respect":-1}}]}]}}},
+{"id":"normal_owner","npc":"owner","phase":"normal","title":"Ngồi uống nước","start":"a","nodes":{"a":{"text":"Ngồi đây nghe bác kể chuyện hồi xưa không con?","choices":[
+  {"text":"Dạ, bác kể đi.","reaction":"Hồi đó bác thua ba trận liền mới hiểu: nóng là thua.","effects":[{"rel":{"relationship":3}}]},
+  {"text":"Con đang bận ạ.","reaction":"Ừ, đi đi con.","effects":[]}]}}}
+]

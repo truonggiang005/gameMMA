@@ -1,0 +1,1 @@
+De them anh chan dung rieng cho bat ky vo si LC nao, dat file PNG vuong ten <fighter_id>.png vao thu muc nay (vd: tran-ngoc-luong.png). Game se tu dong uu tien hien thi anh do.

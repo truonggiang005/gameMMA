@@ -1,0 +1,18 @@
+# Godot 4 cache & local editor data
+.godot/
+.import/
+
+# Local build outputs & signing secrets
+build/
+*.apk
+*.ipa
+*.aab
+*.pck
+tools/debug.keystore
+*.keystore
+*.jks
+*.bak
+
+# OS junk
+.DS_Store
+Thumbs.db

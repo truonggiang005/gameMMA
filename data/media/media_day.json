@@ -1,0 +1,326 @@
+{
+  "press_questions": [
+    {
+      "id": "pq_prediction",
+      "tags": ["general", "title", "defense"],
+      "question": "Khán giả đang chờ từng giờ cho trận gặp {opponent}. Anh dự đoán trận đấu này sẽ kết thúc thế nào?",
+      "choices": [
+        {
+          "tone": "confident",
+          "text": "Hiệp 1 hoặc hiệp 2, trọng tài sẽ phải bước vào can thiệp.",
+          "reaction": "Khán phòng ồ lên! Đèn flash nháy liên tục về phía bàn họp báo.",
+          "headline": "{player} tuyên bố kết thúc sớm {opponent} ngay trong 2 hiệp đầu!",
+          "hype": 16, "fame": 4, "rivalry": 10, "mental": {"confidence": 6, "pressure": 5}, "reporter": 2
+        },
+        {
+          "tone": "respect",
+          "text": "{opponent} rất bản lĩnh. Tôi sẵn sàng cho 15 phút (hoặc 25 phút) sòng phẳng.",
+          "reaction": "Các phóng viên gật đầu ghi chép — một câu trả lời đầy khí chất.",
+          "headline": "{player} dành sự tôn trọng cao độ cho {opponent} trước giờ G",
+          "hype": 8, "fame": 2, "rivalry": -3, "mental": {"calm": 6, "focus": 3}, "reporter": 4
+        },
+        {
+          "tone": "provoke",
+          "text": "Cậu ta nên hỏi trọng tài trước xem có kéo dài nổi qua hiệp đầu không.",
+          "reaction": "Cả khán phòng bật cười pha lẫn tiếng la ó — nhiệt độ tăng vọt!",
+          "headline": "NÓNG: {player} châm ngòi khẩu chiến dữ dội với {opponent}!",
+          "hype": 22, "fame": 6, "rivalry": 16, "mental": {"anger": 5, "excitement": 7, "pressure": 6}, "reporter": 3
+        },
+        {
+          "tone": "calm",
+          "text": "Tôi không bán lời nói. Hẹn gặp tất cả trong lồng bát giác.",
+          "reaction": "Sự lạnh lùng khiến cả hội trường im lặng đúng 1 giây rồi vỗ tay.",
+          "headline": "Ít lời, lạnh lùng: {player} chỉ muốn nói chuyện bằng nắm đấm",
+          "hype": 10, "fame": 2, "rivalry": 2, "mental": {"focus": 7, "calm": 4}, "reporter": 1
+        }
+      ]
+    },
+    {
+      "id": "pq_style",
+      "tags": ["general", "striking", "grappling"],
+      "question": "Giới chuyên môn đánh giá {opponent} cực nguy hiểm ở lối đánh {style}. Anh đã chuẩn bị phương án gì?",
+      "choices": [
+        {
+          "tone": "provoke",
+          "text": "{style} à? Ở trình độ của tôi, đó chỉ là một bài khởi động.",
+          "reaction": "Phóng viên phải hỏi lại để chắc chắn không nghe nhầm!",
+          "headline": "{player} coi thường sở trường {style} của {opponent}!",
+          "hype": 18, "fame": 5, "rivalry": 14, "mental": {"confidence": 5, "anger": 4, "pressure": 4}, "reporter": 2
+        },
+        {
+          "tone": "calm",
+          "text": "Thầy Hùng và tôi đã xem băng rất kỹ. Cứ để diễn biến trong lồng trả lời.",
+          "reaction": "Phóng viên gật đầu hài lòng với sự chuyên nghiệp.",
+          "headline": "{player} giữ bí mật chiến thuật đấu {opponent}",
+          "hype": 8, "fame": 1, "rivalry": 0, "mental": {"focus": 6, "calm": 4}, "reporter": 3
+        },
+        {
+          "tone": "confident",
+          "text": "Tôi sẽ đánh bại cậu ta ngay ở chính sở trường của cậu ta!",
+          "reaction": "Tất cả ống kính đều xoay thẳng vào bạn — tuyên ngôn quá táo bạo!",
+          "headline": "Thách thức cực gắt: {player} muốn thắng {opponent} ngay ở mặt trận {style}",
+          "hype": 19, "fame": 5, "rivalry": 12, "mental": {"excitement": 8, "confidence": 5, "pressure": 5}, "reporter": 4
+        },
+        {
+          "tone": "respect",
+          "text": "Tôi tôn trọng sở trường của đối thủ, nhưng MMA là cuộc chơi toàn diện.",
+          "reaction": "Khán giả vỗ tay hưởng ứng góc nhìn chín chắn.",
+          "headline": "{player} tự tin với lối đánh toàn diện trước {opponent}",
+          "hype": 9, "fame": 2, "rivalry": -2, "mental": {"calm": 5, "confidence": 3}, "reporter": 4
+        }
+      ]
+    },
+    {
+      "id": "pq_title",
+      "tags": ["title", "defense"],
+      "question": "Chiếc đai vô địch LION Championship đang đặt ngay trên bàn! Cảm giác của anh lúc này thế nào?",
+      "choices": [
+        {
+          "tone": "confident",
+          "text": "Chiếc đai vàng đó sinh ra để đặt trên vai tôi.",
+          "reaction": "Cả khán phòng đứng dậy huýt sáo — khoảnh khắc như phim!",
+          "headline": "ĐAI VÀNG LC: {player} khẳng định chủ quyền không thể bàn cãi!",
+          "hype": 22, "fame": 6, "rivalry": 10, "mental": {"confidence": 8, "excitement": 6, "pressure": 5}, "reporter": 4
+        },
+        {
+          "tone": "respect",
+          "text": "Đó là giấc mơ cả sự nghiệp. Tôi sẽ cống hiến một trận 5 hiệp xứng tầm lịch sử.",
+          "reaction": "Một tràng pháo tay vang dội khắp khán phòng họp báo.",
+          "headline": "{player} hứa mang đến trận tranh đai 5 hiệp kinh điển tại LC",
+          "hype": 14, "fame": 4, "rivalry": 2, "mental": {"focus": 6, "calm": 5}, "reporter": 5
+        },
+        {
+          "tone": "provoke",
+          "text": "{opponent} chỉ đang giữ tạm giúp tôi thôi. Tối nay tôi thu hồi!",
+          "reaction": "Micro rung lên vì tiếng hò reo và flash máy ảnh chói lòa!",
+          "headline": "Căng thẳng tột độ trước trận tranh đai: “Chỉ đang giữ tạm giúp tôi thôi!”",
+          "hype": 25, "fame": 7, "rivalry": 18, "mental": {"anger": 5, "excitement": 8, "pressure": 7}, "reporter": 4
+        },
+        {
+          "tone": "calm",
+          "text": "Vàng hay không vẫn là 25 phút trong lồng. Tôi chỉ tập trung từng giây.",
+          "reaction": "Các cây viết kỳ cựu khen ngợi bản lĩnh thép.",
+          "headline": "Đầu lạnh trước trận lớn: {player} không để áp lực chiếc đai chi phối",
+          "hype": 11, "fame": 2, "rivalry": 0, "mental": {"calm": 7, "focus": 6, "pressure": -4}, "reporter": 3
+        }
+      ]
+    },
+    {
+      "id": "pq_cut",
+      "tags": ["general"],
+      "question": "Quá trình ép cân và chuẩn bị cho tuần thi đấu vừa rồi của anh diễn ra ra sao?",
+      "choices": [
+        {
+          "tone": "confident",
+          "text": "Chưa bao giờ thấy sung sức đến thế. Tôi đang ở trạng thái tốt nhất sự nghiệp.",
+          "reaction": "Thông điệp rõ ràng khiến đội góc xanh không thể xem thường.",
+          "headline": "{player} tuyên bố đạt đỉnh thể trạng trước ngày lên cân",
+          "hype": 12, "fame": 3, "rivalry": 3, "mental": {"confidence": 6}, "reporter": 2
+        },
+        {
+          "tone": "calm",
+          "text": "Kỷ luật mỗi ngày, không có bí mật gì. Cảm ơn đội ngũ đã đồng hành.",
+          "reaction": "Câu trả lời gọn gàng, tích cực.",
+          "headline": "Kỷ luật thép là chìa khóa của {player} trong Fight Week",
+          "hype": 7, "fame": 2, "rivalry": -1, "mental": {"calm": 5, "focus": 3}, "reporter": 3
+        },
+        {
+          "tone": "provoke",
+          "text": "Tôi ăn ngủ ngon lành — người đang lo chuyện cân nặng phải là {opponent} kìa.",
+          "reaction": "Khán phòng bật cười thích thú trước cú móc nhẹ tâm lý.",
+          "headline": "{player} chọc ngoáy sự chuẩn bị của {opponent} ngay tại Media Day",
+          "hype": 16, "fame": 4, "rivalry": 10, "mental": {"excitement": 5, "confidence": 3}, "reporter": 3
+        },
+        {
+          "tone": "respect",
+          "text": "Ép cân lúc nào cũng khắc nghiệt, tôn trọng tất cả võ sĩ bước lên bàn cân.",
+          "reaction": "Đồng nghiệp và người hâm mộ đều dành thiện cảm.",
+          "headline": "{player} chia sẻ đầy chân thành về thử thách ép cân MMA",
+          "hype": 8, "fame": 3, "rivalry": -4, "mental": {"calm": 4}, "reporter": 4
+        }
+      ]
+    },
+    {
+      "id": "pq_fans",
+      "tags": ["general", "rivalry", "comeback"],
+      "question": "Nhiều người hâm mộ đang tranh cãi gay gắt trên mạng xã hội về kèo đấu này. Anh muốn nhắn gì tới họ?",
+      "choices": [
+        {
+          "tone": "confident",
+          "text": "Đừng chớp mắt! Các bạn mua vé để xem pháo hoa, tôi sẽ mang pháo hoa đến.",
+          "reaction": "Tiếng reo hò bùng nổ — cực hợp với truyền thông!",
+          "headline": "“Đừng chớp mắt!” — {player} hứa tạo đêm bùng nổ cho khán giả",
+          "hype": 20, "fame": 6, "rivalry": 6, "mental": {"excitement": 7, "confidence": 5}, "reporter": 4
+        },
+        {
+          "tone": "respect",
+          "text": "Cảm ơn mọi người đã ủng hộ võ thuật Việt Nam. Chúng tôi sẽ chiến đấu hết mình.",
+          "reaction": "Cả khán phòng vỗ tay nồng nhiệt.",
+          "headline": "{player} tri ân người hâm mộ trước giờ thượng đài",
+          "hype": 11, "fame": 4, "rivalry": -2, "mental": {"calm": 5, "confidence": 3}, "reporter": 4
+        },
+        {
+          "tone": "provoke",
+          "text": "Ai đang đặt niềm tin vào {opponent} thì chuẩn bị đổi phe đi là vừa!",
+          "reaction": "Câu nói chắc chắn sẽ viral khắp mạng xã hội tối nay!",
+          "headline": "Phát ngôn gây bão mạng: “Chuẩn bị đổi phe đi là vừa!”",
+          "hype": 22, "fame": 6, "rivalry": 14, "mental": {"excitement": 6, "anger": 3, "pressure": 4}, "reporter": 3
+        },
+        {
+          "tone": "calm",
+          "text": "Tranh cãi là chuyện bên ngoài. Trong lồng chỉ có sự thật.",
+          "reaction": "Một kết thúc dứt khoát và điềm tĩnh.",
+          "headline": "{player} gạt bỏ ồn ào mạng xã hội, dồn toàn lực cho trận đấu",
+          "hype": 9, "fame": 2, "rivalry": 0, "mental": {"focus": 6, "pressure": -3}, "reporter": 2
+        }
+      ]
+    }
+  ],
+  "trashtalk_rounds": [
+    {
+      "prompt": "HIỆP 1 KHẨU CHIẾN — Mở màn màn đối đáp trước ống kính",
+      "options": [
+        {
+          "angle": "ko_call",
+          "text": "“Tôi đã xem hết băng của anh. Sơ hở lớn nhất là anh chưa từng gặp ai đánh nhanh như tôi.”",
+          "reply_hung_hang": "“Nhanh à? Để xem nhanh đến đâu khi ăn trọn một đòn nặng của tôi!”",
+          "reply_diem_tinh": "“Xem băng là tốt, nhưng trong lồng không ai đứng yên như trên màn hình đâu.”",
+          "reply_neutral": "“Cứ giữ sự tự tin đó cho tới khi tiếng còi khai cuộc vang lên.”",
+          "hype": 15, "fame": 3, "rivalry": 10, "mental": {"confidence": 4, "excitement": 4}
+        },
+        {
+          "angle": "skill",
+          "text": "“Nền tảng {style} của anh quá một màu. Hôm nay cả khán phòng sẽ thấy điều đó.”",
+          "reply_hung_hang": "“Một màu mà vẫn đủ hạ người ta ầm ầm! Đừng để tôi tóm được anh.”",
+          "reply_diem_tinh": "“Đơn giản nhưng hiệu quả. Anh hãy chứng minh là mình chặn được đi.”",
+          "reply_neutral": "“Mỗi võ sĩ có vũ khí riêng. Trận đấu sẽ chứng minh ai sắc bén hơn.”",
+          "hype": 18, "fame": 4, "rivalry": 13, "mental": {"focus": 3, "anger": 3}
+        },
+        {
+          "angle": "respect",
+          "text": "“Tôi tôn trọng hành trình của anh, nhưng tối nay chiến thắng thuộc về người chuẩn bị kỹ hơn.”",
+          "reply_hung_hang": "“Tốt thôi, đừng lấy sự lịch sự làm cái cớ lúc thất bại.”",
+          "reply_diem_tinh": "“Đúng vậy. Mong cả hai có một màn trình diễn đỉnh cao.”",
+          "reply_neutral": "“Cảm ơn. Cả hai cùng cống hiến một trận đấu đẹp mắt nhé.”",
+          "hype": 8, "fame": 2, "rivalry": -3, "mental": {"calm": 5, "focus": 3}
+        },
+        {
+          "angle": "mind_game",
+          "text": "“Nhìn mặt anh là biết anh đang căng thẳng rồi. Thở sâu đi, còn chưa bước lên sàn mà.”",
+          "reply_hung_hang": "“Căng thẳng? Tôi chỉ đang cố kiềm chế để không đánh anh ngay bây giờ thôi!”",
+          "reply_diem_tinh": "“Cậu đọc nhầm người rồi. Đó là sự tập trung tuyệt đối đấy.”",
+          "reply_neutral": "“Tôi hoàn toàn bình tĩnh và tập trung cho kế hoạch của mình.”",
+          "hype": 20, "fame": 4, "rivalry": 15, "mental": {"anger": 5, "excitement": 5}
+        }
+      ]
+    },
+    {
+      "prompt": "HIỆP 2 KHẨU CHIẾN — Đẩy cao trào trước đám đông",
+      "options": [
+        {
+          "angle": "ko_call",
+          "text": "“Hiệp hai. Chấm hết. Tôi nói trước để anh đỡ bất ngờ!”",
+          "reply_hung_hang": "“Ghi lại câu này đi! Hiệp hai mà anh còn đứng nổi thì tôi nể!”",
+          "reply_diem_tinh": "“Dự đoán càng sớm, áp lực càng đè nặng lên chính cậu đấy.”",
+          "reply_neutral": "“Chờ xem ai là người giơ tay lên khi trọng tài tuyên bố kết quả.”",
+          "hype": 19, "fame": 5, "rivalry": 14, "mental": {"confidence": 5, "pressure": 4}
+        },
+        {
+          "angle": "legacy",
+          "text": "“Khán giả trả tiền để xem người giỏi nhất. Và chiếc vé đó mang tên tôi!”",
+          "reply_hung_hang": "“Thế thì tối nay khán giả sẽ thấy tôi đá văng chiếc vé đó!”",
+          "reply_diem_tinh": "“Người giỏi nhất không cần hét to nhất đâu.”",
+          "reply_neutral": "“Mọi khán giả đều xứng đáng được xem một trận đấu hết mình.”",
+          "hype": 16, "fame": 5, "rivalry": 10, "mental": {"excitement": 6, "confidence": 3}
+        },
+        {
+          "angle": "mind_game",
+          "text": "“Đội của anh có biết anh sợ nhất lúc bị ép sân không? Vì tôi thì biết đấy.”",
+          "reply_hung_hang": "“Ép sân tôi á? Cẩn thận bước vào là dính đòn ngay!”",
+          "reply_diem_tinh": "“Biết và làm được là hai chuyện rất xa nhau.”",
+          "reply_neutral": "“Chiến thuật sẽ do ban huấn luyện và diễn biến thực tế quyết định.”",
+          "hype": 21, "fame": 4, "rivalry": 15, "mental": {"focus": 4, "anger": 4}
+        },
+        {
+          "angle": "respect",
+          "text": "“Không cần ồn ào nữa. Bắt tay xong thì hẹn nhau trong lồng bát giác.”",
+          "reply_hung_hang": "“Hừ, đến lúc đó đừng có mà chạy vòng quanh lồng nhé.”",
+          "reply_diem_tinh": "“Hẹn gặp lại trong lồng.”",
+          "reply_neutral": "“Nhất trí. Hẹn gặp nhau trên sàn đấu.”",
+          "hype": 9, "fame": 2, "rivalry": -4, "mental": {"calm": 6}
+        }
+      ]
+    },
+    {
+      "prompt": "HIỆP 3 KHẨU CHIẾN — Chốt hạ câu viral trước giờ Face-Off",
+      "options": [
+        {
+          "angle": "ko_call",
+          "text": "“Lưu lại đoạn phỏng vấn này đi. Sau trận tôi sẽ nhắc lại từng chữ!”",
+          "reply_hung_hang": "“Tốt! Tôi cũng muốn xem cậu còn cười nổi không sau tiếng chuông!”",
+          "reply_diem_tinh": "“Tôi sẽ nhớ. Chúc cậu giữ đúng phong độ.”",
+          "reply_neutral": "“Chúng ta đều sẵn sàng. Hãy để trận đấu trả lời.”",
+          "hype": 20, "fame": 6, "rivalry": 12, "mental": {"confidence": 5, "excitement": 6, "pressure": 3}
+        },
+        {
+          "angle": "provoke",
+          "text": "“Chuẩn bị lý do bào chữa cho buổi họp báo sau trận đi!”",
+          "reply_hung_hang": "“Quá láo! Mai tôi sẽ cho cậu thấy ai phải xin lỗi!”",
+          "reply_diem_tinh": "“Tôi chưa bao giờ quen bào chữa. Và tối nay cũng không.”",
+          "reply_neutral": "“Tôi không bao giờ viện lý do. Cứ đánh hết mình thôi.”",
+          "hype": 24, "fame": 6, "rivalry": 18, "mental": {"anger": 6, "excitement": 6, "pressure": 5}
+        },
+        {
+          "angle": "respect",
+          "text": "“Chúc anh đủ thể lực và bình an. Chúng ta sẽ tạo nên trận đấu của năm!”",
+          "reply_hung_hang": "“Nghe được đấy. Đánh thật rực lửa vào!”",
+          "reply_diem_tinh": "“Chắc chắn rồi. Trận đấu đáng nhớ nhất sự nghiệp!”",
+          "reply_neutral": "“Chúc cả hai thi đấu bùng nổ và an toàn.”",
+          "hype": 13, "fame": 4, "rivalry": -2, "mental": {"calm": 5, "confidence": 4}
+        },
+        {
+          "angle": "calm",
+          "text": "“Hết giờ nói rồi. Nhìn vào mắt tôi đi.”",
+          "reply_hung_hang": "“Nhìn thẳng luôn. Không chớp mắt!”",
+          "reply_diem_tinh": "“Tôi sẵn sàng.”",
+          "reply_neutral": "“Hẹn gặp lại ngay trên thảm đấu.”",
+          "hype": 15, "fame": 3, "rivalry": 6, "mental": {"focus": 7, "calm": 3}
+        }
+      ]
+    }
+  ],
+  "faceoff_poses": [
+    {
+      "id": "cold",
+      "title": "Lạnh lùng không chớp mắt",
+      "desc": "Giữ ánh mắt thép, bước vào khung hình im lặng tuyệt đối.",
+      "headline": "BỨC ẢNH TRIỆU VIEW: Ánh mắt lạnh băng tại Face-Off {player} vs {opponent}",
+      "crowd": "Cả khán phòng nín thở theo dõi — flash máy ảnh nổ giòn tan!",
+      "hype": 14, "fame": 3, "rivalry": 6, "mental": {"focus": 7, "calm": 4}, "stance_key": "silent"
+    },
+    {
+      "id": "smirk",
+      "title": "Cười khẩy tự tin",
+      "desc": "Nghiêng đầu mỉm cười đầy thách thức trước dàn ống kính.",
+      "headline": "Nụ cười đầy ẩn ý của {player} khiến buổi Face-Off nóng rực!",
+      "crowd": "Đám đông ồ lên thích thú — cực kỳ ăn ảnh!",
+      "hype": 18, "fame": 5, "rivalry": 10, "mental": {"confidence": 6, "excitement": 5}, "stance_key": "provoke"
+    },
+    {
+      "id": "respect",
+      "title": "Gật đầu & chạm nắm đấm",
+      "desc": "Tôn trọng tinh thần võ đạo, giữ hình ảnh chuyên nghiệp.",
+      "headline": "Tinh thần thượng võ: {player} và {opponent} chạm tay đầy tôn trọng",
+      "crowd": "Khán giả vỗ tay tán thưởng nhiệt liệt.",
+      "hype": 10, "fame": 4, "rivalry": -5, "mental": {"calm": 6, "focus": 3}, "stance_key": "respect"
+    },
+    {
+      "id": "heated",
+      "title": "Áp sát thách thức",
+      "desc": "Bước sát mặt đối thủ buộc trọng tài và bảo vệ đứng giữa!",
+      "headline": "XÔ XÁT NHẸ TẠI FACE-OFF: Bảo vệ phải tách {player} và {opponent}!",
+      "crowd": "Hội trường VỠ ÒA! Đèn flash sáng trắng cả sân khấu!",
+      "hype": 26, "fame": 7, "rivalry": 20, "mental": {"anger": 7, "excitement": 8, "pressure": 6}, "stance_key": "provoke"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+[
+{"id":"coach_checkin","type":"daily","title":"Thầy Hùng gọi trao đổi","text":"Thầy muốn biết cậu định ưu tiên điều gì trong thời gian tới.","days":4,"choices":[
+ {"text":"Em nghe theo giáo án của thầy.","result":"Thầy gật đầu hài lòng.","effects":{"rel":{"coach":{"trust":5,"relationship":3}},"mental":{"calm":3}}},
+ {"text":"Em muốn tự quyết nhiều hơn.","result":"Thầy không vui, nhưng để cậu thử.","effects":{"rel":{"coach":{"trust":-4}},"mental":{"confidence":4}}}]},
+{"id":"coach_overload","type":"daily","title":"Thầy lo cậu tập quá sức","text":"Thầy thấy chân cậu nặng rồi. Nghỉ hay cố thêm?","days":2,"conditions":{"min_fatigue":55},"choices":[
+ {"text":"Em sẽ giảm tải.","result":"Một buổi xoa bóp giúp bạn đỡ mệt.","effects":{"fatigue":-12,"rel":{"coach":{"trust":3}}}},
+ {"text":"Em còn chịu được.","result":"Thầy lắc đầu.","effects":{"fatigue":5,"rel":{"coach":{"trust":-3}},"mental":{"excitement":3}}}]},
+{"id":"rival_wrestler","type":"daily","title":"Trần Bá Lực khiêu khích trên mạng","text":"Đô vật Trần Bá Lực đăng bài nói bạn chỉ biết đứng xa mà đá.","days":4,"choices":[
+ {"text":"Đáp trả gay gắt.","result":"Bài đăng lan nhanh.","effects":{"fame":3,"rel":{"opp_wrestler":{"rivalry":8,"respect":-4}},"mental":{"anger":4}}},
+ {"text":"Bỏ qua, tập trung tập luyện.","result":"Bạn giữ được sự tập trung.","effects":{"mental":{"focus":4}}},
+ {"text":"Mời giao lưu đàng hoàng.","result":"Không khí dịu lại.","effects":{"rel":{"opp_wrestler":{"rivalry":-6,"respect":5}}}}]},
+{"id":"rival_boxer","type":"daily","title":"Phạm Gia Bảo thách đấu","text":"Tay đấm Phạm Gia Bảo nói trước ống kính rằng một cú đấm là đủ hạ bạn.","days":4,"conditions":{"min_fame":10},"choices":[
+ {"text":"Nhận lời thách thức.","result":"Người hâm mộ bàn tán sôi nổi.","effects":{"fame":4,"rel":{"opp_boxer":{"rivalry":8}},"mental":{"excitement":5}}},
+ {"text":"Để trận đấu trả lời.","result":"Bạn được khen điềm tĩnh.","effects":{"fame":1,"rel":{"opp_boxer":{"respect":4}}}}]},
+{"id":"social_clip","type":"daily","title":"Video tập luyện được chia sẻ","text":"Một đoạn clip bạn tập ở phòng tập đang được chú ý.","days":3,"choices":[
+ {"text":"Đăng lại và giao lưu với người hâm mộ.","result":"Thêm người theo dõi, nhưng mất sức.","effects":{"fame":4,"energy":-8}},
+ {"text":"Không quan tâm.","result":"Bạn tiết kiệm sức.","effects":{}}]},
+{"id":"sponsor","type":"daily","title":"Nhãn hàng mời quảng bá","text":"Một cửa hàng đồ tập muốn bạn chụp ảnh quảng bá một buổi.","days":3,"conditions":{"min_fame":12},"choices":[
+ {"text":"Nhận lời.","result":"Bạn nhận thù lao quảng bá.","effects":{"money":3000000,"fame":2,"energy":-15,"fatigue":8,"rel":{"manager":{"trust":3}}}},
+ {"text":"Từ chối.","result":"Chị Mai hơi tiếc.","effects":{"rel":{"manager":{"trust":-2}}}}]},
+{"id":"bad_sleep","type":"daily","title":"Đêm mất ngủ","text":"Bạn ngủ không ngon và thấy uể oải.","days":2,"choices":[
+ {"text":"Nghỉ ngơi buổi sáng.","result":"Đỡ hơn một chút.","effects":{"energy":-5}},
+ {"text":"Cố dậy đúng giờ.","result":"Cả ngày nặng nề, nhưng giữ được kỷ luật.","effects":{"energy":-15,"fatigue":6,"rel":{"coach":{"respect":3}}}}]},
+{"id":"nutrition","type":"daily","title":"Tư vấn dinh dưỡng","text":"Chủ phòng tập giới thiệu một buổi tư vấn dinh dưỡng có phí.","days":4,"conditions":{"min_money":1500000},"choices":[
+ {"text":"Đăng ký (1,5 triệu).","result":"Bạn ăn uống khoa học hơn và khoẻ lại nhanh.","effects":{"money":-1500000,"energy":15,"fatigue":-8}},
+ {"text":"Để dịp khác.","result":"Bạn giữ lại tiền.","effects":{}}]},
+{"id":"press_conference","type":"fight_week","title":"Họp báo trước trận gặp {opponent}","text":"Phóng viên hỏi: bạn nói gì về {opponent}?","choices":[
+ {"text":"Tôi tôn trọng đối thủ và đã chuẩn bị kỹ.","result":"Câu trả lời được đánh giá cao.","effects":{"fame":3,"rivalry":-5,"mental":{"calm":6},"rel":{"reporter":{"respect":5}}}},
+ {"text":"Tôi sẽ kết thúc trận này sớm.","result":"Báo chí giật tít lớn.","effects":{"fame":5,"rivalry":12,"mental":{"confidence":6,"pressure":8}}},
+ {"text":"Không bình luận.","result":"Buổi họp báo trôi qua nhạt nhoà.","effects":{"mental":{"focus":3},"rel":{"reporter":{"trust":-3}}}}]},
+{"id":"coach_fight_week","type":"fight_week","title":"Thầy Hùng họp chiến thuật","text":"Còn ít ngày nữa gặp {opponent}. Cậu muốn chuẩn bị thế nào?","choices":[
+ {"text":"Xem băng đối thủ cùng thầy.","result":"Bạn nắm rõ thói quen của đối thủ.","effects":{"mental":{"focus":6,"confidence":3},"rel":{"coach":{"trust":4}}}},
+ {"text":"Tập thêm một buổi đối kháng.","result":"Tự tin hơn nhưng mệt thêm.","effects":{"mental":{"confidence":7},"energy":-20,"fatigue":15}}]},
+{"id":"post_media_win","type":"post","outcomes":["w"],"title":"Phỏng vấn sau chiến thắng","text":"Phóng viên hỏi cảm nghĩ sau khi bạn thắng {opponent}.","days":4,"choices":[
+ {"text":"Khen đối thủ đã chiến đấu hay.","result":"Bạn được lòng người hâm mộ.","effects":{"fame":3,"rivalry":-10,"rel":{"reporter":{"respect":5}}}},
+ {"text":"Gọi tên mục tiêu tiếp theo.","result":"Mọi người nhắc đến bạn nhiều hơn.","effects":{"fame":6,"rivalry":8}}]},
+{"id":"post_media_loss","type":"post","outcomes":["l","d"],"title":"Truyền thông sau trận","text":"Phóng viên hỏi về trận gặp {opponent}.","days":4,"choices":[
+ {"text":"Nhận phần còn thiếu và hứa trở lại.","result":"Người hâm mộ vẫn ủng hộ.","effects":{"fame":2,"rel":{"coach":{"respect":4}}}},
+ {"text":"Không đồng ý với diễn biến trận đấu.","result":"Dư luận tranh cãi.","effects":{"fame":1,"rivalry":10,"rel":{"reporter":{"respect":-5}}}}]}
+]

@@ -1,0 +1,10 @@
+[
+{"id":"evt_feud","title":"Mâu thuẫn với đối thủ bùng lên","trigger":"relation","npc":"opponent","conditions":{"min":{"rivalry":40}},"repeat":"once","effects":[{"flag":"feud:{npc}"},{"story":"Mâu thuẫn cá nhân với {opponent} bắt đầu."}]},
+{"id":"evt_coach_deep","title":"Huấn luyện viên mở lời khuyên chuyên sâu","trigger":"relation","npc":"coach","conditions":{"min":{"trust":65}},"repeat":"once","effects":[{"flag":"coach_deep"}]},
+{"id":"evt_promise_win","title":"Lời hứa chiến thắng","trigger":"choice","repeat":"fight","effects":[{"fight_flag":"promised_win"},{"story":"Hứa sẽ thắng {opponent}."}]},
+{"id":"evt_promise_kept","title":"Giữ đúng lời hứa","trigger":"fight_end","npc":"reporter","conditions":{"fight_flag":"promised_win","result":"win"},"repeat":"fight","effects":[{"rel":{"respect":6,"trust":4}},{"story":"Giữ đúng lời hứa thắng {opponent}."}]},
+{"id":"evt_promise_broken","title":"Không giữ được lời hứa","trigger":"fight_end","npc":"reporter","conditions":{"fight_flag":"promised_win","result":"loss"},"repeat":"fight","effects":[{"rel":{"respect":-6}},{"story":"Thất hứa sau trận gặp {opponent}."}]},
+{"id":"evt_post_talk","title":"Mở các cuộc trao đổi sau trận","trigger":"fight_end","repeat":"fight","effects":[{"fight_flag":"post_talk"}]},
+{"id":"evt_reconcile","title":"Hòa giải","trigger":"choice","npc":"opponent","repeat":"fight","effects":[{"unflag":"feud:{npc}"},{"story":"Hòa giải với {opponent}."}]},
+{"id":"evt_challenge","title":"Lời thách đấu","trigger":"choice","repeat":"fight","effects":[{"story":"Gửi lời thách đấu lại tới {opponent}."}]}
+]

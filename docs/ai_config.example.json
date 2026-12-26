@@ -1,0 +1,9 @@
+{
+  "provider": "anthropic",
+  "url": "https://api.anthropic.com/v1/messages",
+  "model": "claude-haiku-5-5",
+  "api_key": "",
+  "api_key_env": "FIGHTER_LIFE_AI_KEY",
+  "timeout": 20,
+  "max_tokens": 400
+}

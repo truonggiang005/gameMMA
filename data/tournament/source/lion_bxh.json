@@ -1,0 +1,28 @@
+{
+"ngay_nguon": "24/12/2026",
+"url": "https://lionchampionship.vn/bang-xep-hang.html",
+"xep_hang": {
+"f48": ["karina-veis","huynh-kha-my"],
+"f52": ["lo-thi-phung"],
+"m52": ["le-hoang-duc","nguyen-phu-thinh","le-cong-nghi","vo-tien-dat","bui-xuan-nguyen","nguyen-huu-nghia","phung-manh-thang","nguyen-hoang-thai-long","trinh-thanh-cong","phan-ngoc-hieu"],
+"f56": ["aleksandra-stepakova","vo-nguyen-ngoc-linh","tran-le-phi-khanh","vo-vu-le","ta-mai-huong"],
+"m56": ["tran-trong-kim","bui-truong-sinh","do-huy-hoang","dinh-van-khuyen","nguyen-thanh-thoan","luu-duc-manh","pham-van-nam","nguyen-hoang-thach","hoang-tien-trung","luong-trong-nghia"],
+"m60": ["bach-van-nghia","danh-quoc","siyovush-gulmamadov","nguyen-manh-hai","le-quang-linh","kpa-thuan","phan-huy-hoang","du-van-thuan","le-minh-hoang","pham-anh-duc"],
+"m65": ["quang-van-minh","nguyen-huu-han-87","william-gurgui","harry-smith","nguyen-van-lam","nguyen-trung-hai","do-phuc-hau","a-le-thong","lo-hoang-thanh-sang","nguyen-tien-long-108"],
+"m70": ["zhou-luo","tran-minh-trung","ban-van-hoang","bui-van-hung-103","nguyen-tuan-phong","pham-thanh-ngan"],
+"m77": ["zack-bennett","daniel-orouke","sloan-venter","ly-van-huynh","do-thanh-chuong","dang-hoang-minh"]
+},
+"lich_su": {
+"bui-dinh-khai": ["21/11/2026 (LC37): thắng KO hiệp 1 trước Lê Hoàng Đức, giành đai 52kg nam"],
+"le-hoang-duc": ["21/11/2026 (LC37): thua KO hiệp 1 trước Bùi Đình Khải, trận tranh đai 52kg nam"],
+"nguyen-vu-quynh-hoa": ["11/07/2026 (LC33): bảo vệ đai 52kg nữ, thắng điểm Lò Thị Phung"],
+"lo-thi-phung": ["11/07/2026 (LC33): thua điểm Nguyễn Vũ Quỳnh Hoa, trận tranh đai 52kg nữ"],
+"le-van-tuan": ["2026 (LC30): bảo vệ đai 56kg","10/10/2026 (LC36): thua điểm Abdulbosit Siddikov"],
+"abdulbosit-siddikov": ["10/10/2026 (LC36): thắng điểm Lê Văn Tuần"],
+"bui-truong-sinh": ["10/10/2026 (LC36): thắng KO hiệp 2 trước Đỗ Huy Hoàng"],
+"do-huy-hoang": ["10/10/2026 (LC36): thua KO hiệp 2 trước Bùi Trường Sinh"]
+},
+"ghi_chu_dai": {
+"pham-van-nam": "Theo nguồn: cựu vô địch hạng 56kg nam"
+}
+}

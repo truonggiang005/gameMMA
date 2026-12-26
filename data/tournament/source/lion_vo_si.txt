@@ -1,0 +1,164 @@
+# Chép từ https://lionchampionship.vn/vo-si.html (LION Championship Fanzone - trang cộng đồng, KHÔNG chính thức)
+# Cột: slug|tên|hạng cân|thắng-thua-hoà|quốc tịch|V (nguồn đánh dấu "Vô địch")
+a-le-thong|A Lê Thông|65kg nam|2-0-0|VN
+aaron-clarke|Aaron Clarke|60kg nam|0-0-0|VN
+abdulbosit-siddikov|Abdulbosit Siddikov|56kg nam|5-0-0|UZ
+adel-iabbarov|Adel Iabbarov|65kg nam|1-1-0|RU
+aleksandra-stepakova|Aleksandra Stepakova|56kg nữ|2-1-0|RU
+athichey-chanreach|Athichey Chanreach|60kg nam|1-2-0|KH
+au-liem-bac|Âu Liêm Bác|60kg nam|0-0-0|CN
+au-van-hien|Âu Văn Hiển|56kg nam|0-1-0|VN
+bach-van-nghia|Bạch Văn Nghĩa|60kg nam|3-1-0|VN
+ban-van-hoang|Bàn Văn Hoàng|70kg nam|3-2-0|VN
+bui-dinh-khai|Bùi Đình Khải|52kg nam|6-4-0|VN|V
+bui-truong-sinh|Bùi Trường Sinh|56kg nam|8-4-0|VN
+bui-van-hung-103|Bùi Văn Hùng|70kg nam|4-2-0|VN
+bui-xuan-nguyen|Bùi Xuân Nguyên|52kg nam|3-3-0|VN
+cao-bowen|Cao Bowen||0-1-0|CN
+chayut-rojanakat|Chayut Rojanakat|70kg nam|5-0-0|TH
+claudio-cautinho|Claudio Cautinho|60kg nam|0-0-0|BR
+danh-quoc|Danh Quốc|60kg nam|3-2-0|VN
+daniel-orouke|Daniel Orouke|77kg nam|1-2-0|US
+diep-thanh-tung|Diệp Thanh Tùng|65kg nam|0-0-0|VN
+dindo-camansa|Dindo Camansa|60kg nam|4-8-0|PH
+du-van-thuan|Dư Văn Thuận|60kg nam|2-1-0|VN
+dang-hoang-minh|Đặng Hoàng Minh|77kg nam|2-4-0|VN
+dinh-chi-cong|Đinh Chí Công|60kg nam|0-4-0|VN
+dinh-van-khuyen|Đinh Văn Khuyến|56kg nam|4-2-0|VN
+do-huy-hoang|Đỗ Huy Hoàng|56kg nam|3-2-0|VN
+do-nguyen-minh-quyen|Đỗ Nguyễn Minh Quyền|56kg nam|1-0-0|VN
+do-phuc-hau|Đỗ Phúc Hậu|65kg nam|3-1-0|VN
+do-thanh-chuong|Đỗ Thành Chương|77kg nam|3-1-0|VN
+eric-balacoa|Eric Balacoa||4-1-1|PH
+gao-long-jie-cao-long-kiet|Gao Long Jie (Cao Long Kiệt)|56kg nam|4-3-0|CN
+gleb-orcharov|Gleb Orcharov|70kg nam|0-1-0|RU
+ha-the-anh|Hà Thế Anh|70kg nam|2-0-0|VN
+harry-smith|Harry Smith|65kg nam|1-1-0|GB
+ho-tuan-an|Hồ Tuấn An|56kg nam|9-2-0|VN
+hoang-dinh-tien|Hoàng Đình Tiến|52kg nam|0-1-0|VN
+hoang-tien-trung|Hoàng Tiến Trung|56kg nam|2-0-0|VN
+houn-mada|Houn Mada||0-0-0|KH
+huynh-hai-dang|Huỳnh Hải Đăng|52kg nam|0-1-0|VN
+huynh-kha-my|Huỳnh Khả My|48kg nữ|0-1-0|VN
+huynh-ngoc-tin|Huỳnh Ngọc Tín|56kg nam|2-3-0|VN
+jeanne-pierre-ian-opperman|Jeanne-Pierre Ian Opperman|77kg nam|0-1-0|ZA
+john-dave-almanza|John Dave Almanza|56kg nam|6-2-0|PH
+jovidon-khojaev|Jovidon Khojaev|70kg nam|4-3-1|TJ|V
+kpa-thuan|K'Pa Thuân|60kg nam|0-0-0|VN
+karina-veis|Karina Veis|48kg nữ|2-1-0|RU
+kyaw-wai-yan-tun|Kyaw Wai Yan Tun|60kg nam|2-1-0|MM
+le-cong-nghi|Lê Công Nghị|52kg nam|1-1-0|VN
+le-hoang-duc|Lê Hoàng Đức|52kg nam|3-2-0|VN
+le-huy-hoang|Lê Huy Hoàng|56kg nam|3-7-0|VN
+le-minh-hoang|Lê Minh Hoàng|60kg nam|1-2-0|VN
+le-nguyen-phuc|Lê Nguyên Phúc|60kg nam|0-2-0|VN
+le-quang-linh|Lê Quang Linh|60kg nam|6-1-0|VN
+le-van-hoang|Lê Văn Hoàng|56kg nam|0-1-0|VN
+le-van-trong|Lê Văn Trọng|56kg nam|2-0-0|VN
+le-van-tuan|Lê Văn Tuần|56kg nam|7-9-0|VN|V
+le-van-vu|Lê Văn Vũ|56kg nam|2-2-0|VN
+li-lei-ly-loi|Li Lei (Lý Lôi)|56kg nam|4-1-0|CN
+lo-hoang-thanh-sang|Lò Hoàng Thanh Sang|65kg nam|0-1-0|VN
+lo-thi-phung|Lò Thị Phung|52kg nữ|4-2-0|VN
+luong-hoang-huy|Lương Hoàng Huy|60kg nam|1-0-0|VN
+luong-thanh-phuc|Lương Thành Phúc|60kg nam|0-0-0|VN
+luong-trong-nghia|Lương Trọng Nghĩa|56kg nam|2-2-0|VN
+luu-duc-manh|Lưu Đức Mạnh|56kg nam|7-4-0|VN
+luu-huy-duc|Lưu Huy Đức|65kg nam|0-0-0|VN
+luu-long-quyen|Lưu Long Quyền||0-0-0|CN
+ly-dieu-phuoc|Lý Diệu Phước|56kg nam|0-0-0|VN
+ly-thien-dao|Lý Thiên Đào||0-0-0|CN
+ly-van-huynh|Lý Văn Huỳnh|77kg nam|3-2-0|VN
+nguyen-duc-thang|Nguyễn Đức Thắng|60kg nam|1-0-0|VN
+nguyen-hoang-hai-trieu|Nguyễn Hoàng Hải Triều|60kg nam|0-0-0|VN
+nguyen-hoang-thach|Nguyễn Hoàng Thạch|56kg nam|6-2-0|VN
+nguyen-hoang-thai-long|Nguyễn Hoàng Thái Long|52kg nam|1-0-0|VN
+nguyen-hop-hai|Nguyễn Hợp Hải|60kg nam|2-5-0|
+nguyen-huu-han-87|Nguyễn Hữu Hân|65kg nam|2-0-0|VN
+nguyen-huu-nghia|Nguyễn Hữu Nghĩa|52kg nam|2-2-0|VN
+nguyen-khac-duy|Nguyễn Khắc Duy|56kg nam|0-2-0|
+nguyen-manh-hai|Nguyễn Mạnh Hải|60kg nam|3-1-0|VN
+nguyen-ngoc-phu|Nguyễn Ngọc Phú|56kg nam|0-0-0|VN
+nguyen-ngoc-thuc|Nguyễn Ngọc Thức||0-0-0|VN
+nguyen-ngoc-truong-son|Nguyễn Ngọc Trường Sơn|60kg nam|0-1-0|VN
+nguyen-nguyen-chuong|Nguyễn Nguyên Chương|60kg nam|0-0-0|VN
+nguyen-phu-thinh|Nguyễn Phú Thịnh|52kg nam|4-2-0|VN
+nguyen-quoc-bao|Nguyễn Quốc Bảo|56kg nam|1-2-0|VN
+nguyen-quoc-huy|Nguyễn Quốc Huy|65kg nam|0-1-0|VN
+nguyen-tan-an|Nguyễn Tấn An|60kg nam|0-0-0|VN
+nguyen-thanh-duy|Nguyễn Thanh Duy|56kg nam|1-1-0|VN
+nguyen-thanh-nam|Nguyễn Thành Nam|56kg nam|0-0-0|VN
+nguyen-thanh-thoan|Nguyễn Thành Thoan|56kg nam|4-1-0|VN
+nguyen-the-linh|Nguyễn Thế Linh|60kg nam|0-0-0|VN
+nguyen-tien-long-108|Nguyễn Tiến Long|65kg nam|3-5-0|VN
+nguyen-tien-phat|Nguyễn Tiến Phát|56kg nam|0-0-0|VN
+nguyen-tri-manh|Nguyễn Trí Mạnh|56kg nam|2-1-0|VN
+nguyen-trung-hai|Nguyễn Trung Hải|65kg nam|3-6-0|VN
+nguyen-tuan-phong|Nguyễn Tuấn Phong|70kg nam|0-2-0|VN
+nguyen-van-lam|Nguyễn Văn Lâm|65kg nam|1-3-0|VN
+nguyen-van-thanh|Nguyễn Văn Thanh|52kg nam|0-1-0|VN
+nguyen-viet-tai|Nguyễn Viết Tài|56kg nam|1-0-0|VN
+nguyen-vo-minh-quy|Nguyễn Võ Minh Quý|56kg nam|0-0-0|VN
+nguyen-vu-quynh-hoa|Nguyễn Vũ Quỳnh Hoa|52kg nữ|5-1-0|VN|V
+nguyen-xuan-phuong|Nguyễn Xuân Phương||0-0-0|VN
+pham-anh-duc|Phạm Anh Đức|60kg nam|3-5-0|VN
+pham-binh-minh|Phạm Bình Minh|56kg nam|0-0-0|VN
+pham-duy-quyen|Phạm Duy Quyền|65kg nam|1-0-0|VN
+pham-hoang-hao|Phạm Hoàng Hạo|65kg nam|1-0-0|VN
+pham-thanh-ngan|Phạm Thanh Ngân|70kg nam|3-1-0|VN
+pham-van-hao|Phạm Văn Hào|56kg nam|3-2-0|VN
+pham-van-nam|Phạm Văn Nam|56kg nam|7-2-0|VN
+pham-vo-son-liem|Phạm Võ Sơn Liêm||0-1-0|VN
+phan-huy-hoang|Phan Huy Hoàng|60kg nam|2-8-0|VN
+phan-ngoc-hieu|Phan Ngọc Hiếu|52kg nam|2-3-0|VN
+phan-ngoc-tuyet-dung|Phan Ngọc Tuyết Dũng|52kg nam|0-1-0|VN
+phan-trong-hieu|Phan Trọng Hiếu|60kg nam|0-1-0|VN
+phan-vu-bao|Phan Vũ Bảo|56kg nam|0-0-0|VN
+pheakdey-dalin|Pheakdey Dalin|65kg nam|0-0-0|KH
+phin-sochanty|Phin Sochanty|65kg nam|0-0-0|KH
+phung-manh-thang|Phùng Mạnh Thắng|52kg nam|1-1-0|VN
+quang-van-minh|Quàng Văn Minh|65kg nam|5-3-0|VN
+renaud-gurgui|Renaud Gurgui|56kg nam|1-2-0|FR
+shama-yige-sa-ma-di-cach|Shama Yige (Sa Mã Dĩ Cách)|56kg nam|1-3-0|
+shen-long-tham-long|Shen Long (Thẩm Long)|65kg nam|4-6-0|CN
+sherzod-quayumov|Sherzod Quayumov|60kg nam|8-6-0|TJ
+siyovush-gulmamadov|Siyovush Gulmamadov|60kg nam|6-4-0|TJ
+sloan-venter|Sloan Venter|77kg nam|2-1-0|ZA
+ta-mai-huong|Tạ Mai Hương|56kg nữ|0-1-0|VN
+tha-vanthorn|Tha Vanthorn|56kg nam|0-0-0|KH
+tham-trung-hao|Thẩm Trung Hào|65kg nam|4-2-0|CN
+thuong-soai-nam|Thương Soái Nam|60kg nam|0-0-0|CN
+tran-huy-hai|Trần Huy Hải|56kg nam|0-0-0|VN
+tran-khanh-hung|Trần Khánh Hùng|60kg nam|0-0-0|VN
+tran-le-phi-khanh|Trần Lê Phi Khanh|56kg nữ|12-0-0|VN
+tran-minh-nhut|Trần Minh Nhựt|60kg nam|4-4-0|VN
+tran-minh-trung|Trần Minh Trung|70kg nam|2-2-0|VN
+tran-ngoc-lam|Trần Ngọc Lâm|56kg nam|2-3-0|VN
+tran-ngoc-luong|Trần Ngọc Lượng|60kg nam|9-2-0|VN|V
+tran-nguyen-loc|Trần Nguyên Lộc|56kg nam|3-2-0|VN
+tran-nhat-long|Trần Nhật Long|60kg nam|1-4-0|VN
+tran-quoc-tuan|Trần Quốc Tuấn|70kg nam|0-0-0|VN
+tran-tra-my|Trần Trà My|52kg nam|2-1-0|VN
+tran-trong-kim|Trần Trọng Kim|56kg nam|7-7-0|VN
+tran-van-trong|Trần Văn Trọng|56kg nam|0-1-0|VN
+tran-vi-quang|Trần Vĩ Quang|60kg nam|0-0-0|VN
+tran-viet-anh-113|Trần Việt Anh||0-0-0|VN
+trieu-than-khai|Triệu Thần Khải|65kg nam|0-0-0|CN
+trinh-dinh-duc|Trịnh Đình Đức|60kg nam|0-0-0|VN
+trinh-thanh-cong|Trịnh Thành Công|52kg nam|0-0-0|VN
+truong-cao-minh-phat|Trương Cao Minh Phát|60kg nam|1-0-0|VN
+truong-vi-nhat|Trương Vi Nhạt|60kg nam|1-0-0|VN
+tuolie-bahetijiang-to-hop-de-giang|Tuolie Bahetijiang (Tô Hợp Đề Giang)|56kg nam|12-7-0|CN
+vo-minh-nghia|Võ Minh Nghĩa|56kg nam|1-0-0|VN
+vo-nguyen-ngoc-linh|Võ Nguyễn Ngọc Linh|56kg nữ|2-1-0|VN
+vo-tien-dat|Võ Tiến Đạt|52kg nam|1-1-0|VN
+vo-tran-anh-tuan|Võ Trần Anh Tuấn|65kg nam|0-0-0|VN
+vo-vu-le|Võ Vũ Lê|56kg nữ|0-1-0|VN
+von-kimcheng|Von Kimcheng|56kg nam|0-0-0|KH
+voraphorn-jayamram|Voraphorn Jayamram|70kg nam|0-0-0|TH
+vu-dai-luat|Vũ Đại Luật|56kg nam|0-0-0|VN
+william-gurgui|William Gurgui|65kg nam|5-2-0|FR
+zack-bennett|Zack Bennett|77kg nam|7-0-0|NZ
+zhou-luo|Zhou Luo|70kg nam|13-6-0|CN
+zhu-baolei-chu-bao-loi|Zhu Baolei (Chu Bảo Lỗi)|60kg nam|0-0-0|CN
+zuo-zixi|Zuo Zixi||0-0-0|
